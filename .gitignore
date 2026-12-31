@@ -1,0 +1,8 @@
+# Ignore local exports and secrets
+*.env
+.env
+*.key
+credentials.json
+token.json
+.DS_Store
+~$*
